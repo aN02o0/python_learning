@@ -1,0 +1,36 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Buildozer / Android
+.buildozer/
+bin/
+
+# Python build artifacts
+build/
+dist/
+*.egg-info/
+
+# Databases / local data
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Logs
+*.log
+
+# Local secrets / environment
+.env
+.env.*
+
+# Temporary files
+*.tmp
+*.bak
